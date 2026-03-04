@@ -1,0 +1,22 @@
+# 博客配置
+title: Frank 的进步空间
+description: 每天进步一点点
+author: Frank
+baseurl: "/daydayup"
+url: "https://frank-dudet.github.io"
+
+# Jekyll 主题
+theme: minima
+
+# 构建配置
+markdown: kramdown
+highlighter: rouge
+
+# 要包含的文件
+include:
+  - _posts
+  - assets
+
+# 插件
+plugins:
+  - jekyll-feed
